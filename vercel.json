@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/auto-discount",
+      "schedule": "0 * * * *"
+    }
+  ]
+}
